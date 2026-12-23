@@ -1,4 +1,4 @@
-# 📱 Student Social Media Addiction Analysis Using NLP & LLM
+# 📱 Student Social Media Addiction Analysis Using Advanced NLP and LLMS
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
